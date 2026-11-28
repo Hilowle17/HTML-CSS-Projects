@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Invitation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="overlay"></div>
+        <div class="content">
+            <h1>You're Invited!</h1>
+            <h2>Join Us for an Unforgettable Night</h2>
+            <div class="details">
+                <p><i class="fas fas-calender-all"></i>Date: December 30,2025</p>
+                <p><i class="fas fas-clock"></i>Time: 8:00 PM</p>
+                <p><i class="fas fas map-marker-all"></i>Location: Silver Hall: Mogadisho</p>
+            </div>
+        </div>
+        <a href="#rvsp" class="rvsp-btn">RSVP Now</a>
+    </div>
+
+    <!-- RVSP Form-->
+    <div class="rsvp" class="rsvp-form">
+        <h2>RSVP</h2>
+        <form action="#">
+            <input type="text" placeholder="Enter Your Name" required>
+            <input type="email" placeholder="Enter Your Email" required>
+            <select>
+                <option value="" disabled selected>Will You attend</option>
+                <option value="yes">Yes, i will be there</option>
+                <option value="no">No, I cant make it</option>
+            </select>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
